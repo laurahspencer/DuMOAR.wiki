@@ -12,9 +12,9 @@ Libraries were prepared by Sam White of the Roberts Lab using the  Pico Methyl-S
 - [QC with Bioanalyzer](https://robertslab.github.io/sams-notebook/2020/11/25/Bioanalyzer-M.magister-MBD-BSseq-Libraries.html) 
 - [Library quantification with Qubit](https://robertslab.github.io/sams-notebook/2020/12/02/Library-Quantification-M.magister-MBD-BSseq-Libraries-with-Qubit.html)  
 
+- [_Add description of sequence data here_]
 
 #### Raw data
-- [_Add description of sequence data here_]
 - Raw data from sequencing facility is located in the following places:
   - On Sedna: /share/nwfsc/knichols/Dungeness/MBDseq_UOdata/.  Checksums for these raw files are saved on Sedna here - /home/lspencer/DuMOAR/admin/checksums_no-concat_441[6,7].txt
   - In Laura's NOAA Google Drive: [dungeness_2022/raw-data/MBD-BS/](https://drive.google.com/drive/folders/1WcaYzO0Agc5NwcmxxjeZ2ubFr-fFYw4i?usp=share_link), which include checksums generated from files on Sedna. 

@@ -12,7 +12,7 @@ Libraries were prepared by Sam White of the Roberts Lab using the  Pico Methyl-S
 - [QC with Bioanalyzer](https://robertslab.github.io/sams-notebook/2020/11/25/Bioanalyzer-M.magister-MBD-BSseq-Libraries.html) 
 - [Library quantification with Qubit](https://robertslab.github.io/sams-notebook/2020/12/02/Library-Quantification-M.magister-MBD-BSseq-Libraries-with-Qubit.html)  
 
-- [_Add description of sequence data here_]
+**[_Add description of sequence data here_]**
 
 #### Raw data
 - Raw data from sequencing facility is located in the following places:

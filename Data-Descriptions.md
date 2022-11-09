@@ -9,7 +9,7 @@ _links and description of genomic data types_
   - On NOAA Google Drive: [crab epigenetics/raw-data-backup/MBD-BS/](https://drive.google.com/drive/folders/1WcaYzO0Agc5NwcmxxjeZ2ubFr-fFYw4i?usp=share_link), which include checksums generated from files on Sedna. 
 
 #### Trimmed data
-- MBDBS-Seq data, trimmed using Trim Galore with the script [](), is located in Laura's NOAA Google Drive: [dungeness_2022/MBDSeq_trimmed](https://drive.google.com/drive/folders/1VkXEJbLpOXwmKK-PQyrmRr7ocke2zGiN?usp=share_link)
+- MBDBS-Seq data, trimmed using Trim Galore with the script [trim-mbdbs-before-concat.sh](https://raw.githubusercontent.com/laurahspencer/DuMOAR/main/scripts/trim-mbdbs-before-concat.sh), is located in Laura's NOAA Google Drive: [dungeness_2022/MBDSeq_trimmed](https://drive.google.com/drive/folders/1VkXEJbLpOXwmKK-PQyrmRr7ocke2zGiN?usp=share_link)
 
 ### RNA-Seq
 - On Sedna: /share/nwfsc/knichols/Dungeness/RNASeq_gill/  
